@@ -231,7 +231,7 @@ p{margin-top:4px;text-wrap:pretty}
   .col section+section{margin-top:21px}
   .award{margin-top:22px}
 }
-@page{size:A4;margin:12mm 13mm}
+@page{size:A4;margin:10mm 11mm}
 @media print{
   :root{--gutter:0px;--ink:#142440;--body:#2b3c53;--muted:#42546d;background:white}
   *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
@@ -279,4 +279,48 @@ p{margin-top:4px;text-wrap:pretty}
   .citation span{margin-top:1px}
   #publications a>.icon,.award>.icon{width:14px;height:14px}
   footer.print{margin-top:15px;padding-top:8px;border-top:1px solid var(--line);font-size:11px;color:var(--accent);text-align:right}
+}
+
+
+/* Employer names and links to the institutions' official records. */
+.employers li+li{margin-top:15px}
+.employers h3 a{display:inline;line-height:1.4}
+.employers h3 a .icon{width:14px;height:14px;margin-left:5px;color:var(--muted);vertical-align:-1px}
+.employers h3 a:hover,.employers h3 a:hover .icon{color:var(--accent)}
+.org-name,.work-summary{font-size:13px;line-height:1.48}
+.work-summary{border-left:2px solid #cfdbfb;padding-left:10px;margin-top:7px}
+@media screen and (min-width:756px){
+  .columns{grid-template-columns:50% 50%}
+  .col section+section{margin-top:21px}
+  #skills li{font-size:12px;padding:5px 9px}
+  #education li+li{margin-top:10px}
+  .col:first-child{padding-right:clamp(20px,3vw,38px)}
+  .col+.col{padding-left:clamp(20px,3vw,38px)}
+  #languages dl{font-size:13px;gap:8px}
+}
+@media screen and (max-width:755px){
+  .employers li+li{margin-top:17px}
+}
+@media print{
+  .employers li+li{margin-top:8px}
+  .org-name,.work-summary{font-size:11.5px;line-height:1.38;margin-top:1px}
+  .work-summary{margin-top:4px}
+  .employers h3 a .icon{width:11px;height:11px}
+  .columns{grid-template-columns:53% 47%}
+  #skills ul{display:block;line-height:1.38;font-size:11.5px;color:var(--body)}
+  #skills li{display:inline;padding:0;background:none;color:inherit;font:inherit}
+  #skills li:not(:last-child)::after{content:", "}
+  .col section+section{margin-top:12px}
+  .panel,.panel[hidden]{padding-top:13px}
+  .award{margin-top:12px}
+  .project-list p{font-size:11.6px;line-height:1.38;margin-bottom:3px}
+  .project-list .tools{padding-top:2px}
+  #education li+li{margin-top:6px}
+  #education p{line-height:1.4}
+  .org-name,.work-summary{line-height:1.35}
+  #publications .citation strong{line-height:1.37}
+  #publications a{padding-block:4px}
+
+  footer.print{margin-top:11px;padding-top:6px}
+
 }
