@@ -7,85 +7,12 @@
   <title>Dimash Khoroshun</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Space+Grotesk:wght@300;400;500&family=Space+Mono:wght@400&display=swap" rel="stylesheet">
-  <style>
-    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-    :root{
-      --bg:#0d1117;--bg2:#161b22;--bg3:#21262d;--text:#e6edf3;
-      --muted:#9aa4af;--faint:#66707c;--blue:#79b8ff;--blue2:#2869c7;
-      --border:rgba(255,255,255,.08);--border2:rgba(255,255,255,.13);
-      --sans:'Space Grotesk',system-ui,sans-serif;--body:'Inter',system-ui,sans-serif;
-      --mono:'Space Mono',monospace
-    }
-    html{scroll-behavior:smooth}
-    body{background:var(--bg);color:var(--text);font-family:var(--body);font-size:15px;line-height:1.65;font-weight:300}a{color:inherit}
-    nav{position:fixed;top:0;left:0;right:0;z-index:20;height:56px;padding:0 2.5rem;display:flex;align-items:center;justify-content:space-between;background:rgba(13,17,23,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
-    .nav-name{font-family:var(--sans);font-weight:500;text-decoration:none}
-    .nav-links{display:flex;gap:1.7rem;list-style:none}
-    .nav-links a{font:11px var(--mono);color:var(--muted);text-decoration:none;letter-spacing:.05em}
-    .nav-links a:hover{color:var(--blue)}
-    .hero{min-height:92vh;display:grid;grid-template-columns:1fr 400px;gap:4rem;align-items:center;max-width:1200px;margin:auto;padding:90px 4rem 3rem}
-    .hero-tag{font:11px var(--mono);color:var(--blue);letter-spacing:.12em;text-transform:uppercase;margin-bottom:1.3rem}
-    h1{font-family:var(--sans);font-size:clamp(2.7rem,5vw,4.3rem);font-weight:300;line-height:1.08;letter-spacing:-.035em;margin-bottom:1.4rem}
-    h1 span{color:var(--blue);font-weight:500}
-    .hero-bio{max-width:600px;color:var(--muted);line-height:1.85;margin-bottom:1rem}
-    .hero-focus{max-width:600px;color:var(--text);font-size:14px;margin-bottom:2rem}
-    .hero-links{display:flex;flex-wrap:wrap;gap:.6rem}
-    .btn{display:inline-flex;padding:.5rem 1.05rem;border:1px solid var(--border2);font:11px var(--mono);text-decoration:none;letter-spacing:.04em}
-    .btn:hover{border-color:var(--blue);color:var(--blue)}
-    .btn-primary{background:var(--blue2);border-color:var(--blue2);color:#fff}
-    .card{background:var(--bg2);border:1px solid var(--border2);overflow:hidden}
-    .photo-wrap{height:320px;overflow:hidden;position:relative;border-bottom:1px solid var(--border)}
-    .photo-wrap img{width:100%;height:100%;object-fit:cover;object-position:center 15%;display:block;filter:grayscale(10%) contrast(1.05)}
-    .photo-overlay{position:absolute;left:0;right:0;bottom:0;height:45%;background:linear-gradient(to top,var(--bg2),transparent)}
-    .photo-label{position:absolute;left:1.2rem;bottom:1rem;z-index:2}
-    .photo-name{font:10px var(--mono);color:var(--blue);letter-spacing:.1em;text-transform:uppercase}
-    .photo-org{font-size:12px;color:rgba(255,255,255,.55)}
-    .card-body{padding:1.4rem 1.6rem}
-    .card-row{display:grid;grid-template-columns:50px 1fr;gap:.75rem;margin:.55rem 0}
-    .card-key{font:10px var(--mono);color:var(--blue);text-transform:uppercase}
-    .card-val{font-size:13px;color:var(--muted)}
-    .card-val a{color:inherit}
-    section{max-width:1200px;margin:auto;padding:4.25rem 4rem;border-top:1px solid var(--border)}
-    .section-head{display:flex;align-items:center;gap:1rem;margin-bottom:2.5rem}
-    .section-num{font:11px var(--mono);color:var(--blue)}
-    h2{font-family:var(--sans);font-size:1.75rem;font-weight:400}
-    .project-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
-    .project{background:var(--bg2);border:1px solid var(--border2);padding:1.7rem}
-    .project-label{font:10px var(--mono);color:var(--blue);text-transform:uppercase;letter-spacing:.08em;margin-bottom:.7rem}
-    .project h3{font-family:var(--sans);font-size:1.08rem;font-weight:500;margin-bottom:.8rem}
-    .project p{font-size:14px;color:var(--muted)}
-    .stack{margin-top:1rem;font:10px var(--mono);color:var(--faint);line-height:1.6}
-    .list{border:1px solid var(--border2)}
-    .item{display:grid;grid-template-columns:70px 1fr;gap:1.25rem;padding:1.35rem 1.6rem;background:var(--bg2);border-bottom:1px solid var(--border);text-decoration:none;color:var(--text);transition:background .2s,border-color .2s}
-    .item:last-child{border-bottom:none}
-    .item:hover{background:#1b2129}
-    .year{font:11px var(--mono);color:var(--blue);letter-spacing:.03em;padding-top:2px}
-    .title{font-size:14px;line-height:1.5;margin-bottom:.35rem;color:var(--text);font-weight:400}
-    .meta{font:11px var(--mono);color:#77808b;line-height:1.65}
-    .edu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
-    .edu{background:var(--bg2);border:1px solid var(--border2);padding:1.55rem}
-    .edu h3{font-size:14px;line-height:1.5;font-weight:500;margin:.55rem 0 .4rem}
-    .edu p{font-size:13px;color:var(--muted)}
-    .award{display:grid;grid-template-columns:75px 1fr;gap:1.4rem;background:var(--bg2);border:1px solid var(--border2);padding:1.6rem}
-    .place{font-family:var(--sans);font-size:2.5rem;color:var(--blue);font-weight:500}
-    .award p{font-size:14px;color:var(--muted)}
-    .award a{color:var(--blue);text-decoration:none}
-    .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));border:1px solid var(--border2)}
-    .skill{padding:1.35rem;background:var(--bg2);border-right:1px solid var(--border);border-bottom:1px solid var(--border)}
-    .skill h3{font:10px var(--mono);color:var(--blue);text-transform:uppercase;letter-spacing:.08em;margin-bottom:.7rem}
-    .tags{display:flex;flex-wrap:wrap;gap:.35rem}
-    .tag{font-size:12px;color:var(--muted);background:var(--bg3);border:1px solid var(--border);padding:2px 7px}
-    footer{max-width:1200px;margin:auto;padding:2.5rem 4rem 3rem;border-top:1px solid var(--border);display:flex;justify-content:space-between;gap:1rem;color:var(--muted)}
-    footer ul{display:flex;flex-wrap:wrap;gap:1.2rem;list-style:none}
-    footer a{font:11px var(--mono);color:var(--muted);text-decoration:none}
-    footer a:hover{color:var(--blue)}
-    @media(max-width:800px){
-      nav{padding:0 1.4rem}.nav-links{display:none}
-      .hero{grid-template-columns:1fr;padding:85px 1.4rem 3rem;gap:2.5rem}
-      section{padding:3.25rem 1.4rem}.project-grid,.edu-grid{grid-template-columns:1fr}
-      footer{padding:2rem 1.4rem;flex-direction:column}.card{max-width:390px}
-    }
-  </style>
+  <link rel="canonical" href="https://dimash3228.github.io/">
+  <link rel="alternate" hreflang="en" href="https://dimash3228.github.io/">
+  <link rel="alternate" hreflang="ru" href="https://dimash3228.github.io/ru/">
+  <link rel="alternate" hreflang="x-default" href="https://dimash3228.github.io/">
+  <link rel="stylesheet" href="/assets/profile.css">
+  <script defer src="/assets/profile.js"></script>
 </head>
 <body>
 <nav>
@@ -97,6 +24,10 @@
     <li><a href="#awards">Awards</a></li>
     <li><a href="#skills">Skills</a></li>
   </ul>
+  <div class="languages" role="group" aria-label="Language">
+    <a lang="en" hreflang="en" href="/" aria-label="English" title="English" aria-current="page">EN</a>
+    <a lang="ru" hreflang="ru" href="/ru/" aria-label="Русский" title="Русский">RU</a>
+  </div>
 </nav>
 
 <div class="hero">
@@ -197,20 +128,5 @@
     <li><a href="https://www.linkedin.com/in/dimash-khoroshun" target="_blank">LinkedIn</a></li>
   </ul>
 </footer>
-
-<script>
-  // Restore the original embedded portrait from the last pre-redesign commit.
-  // The GitHub avatar remains as a fallback if the request is blocked or offline.
-  (async () => {
-    try {
-      const url = 'https://raw.githubusercontent.com/Dimash3228/Dimash3228.github.io/8d3c300ef89e120abc95daa6ad1dfb6fab7437e2/index.html';
-      const response = await fetch(url);
-      if (!response.ok) return;
-      const source = await response.text();
-      const match = source.match(/<img\s+src="(data:image\/jpeg;base64,[^"]+)"/i);
-      if (match) document.getElementById('portrait').src = match[1];
-    } catch (_) {}
-  })();
-</script>
 </body>
 </html>
