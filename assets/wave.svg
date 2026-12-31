@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 260" preserveAspectRatio="none" fill="none">
+<defs>
+  <linearGradient id="ink" x1="0" y1="0" x2="540" y2="0" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#284bff" stop-opacity="0"/>
+    <stop offset=".30" stop-color="#4965fc" stop-opacity=".06"/>
+    <stop offset=".57" stop-color="#4669ff" stop-opacity=".67"/>
+    <stop offset=".85" stop-color="#224fec" stop-opacity=".8"/>
+    <stop offset="1" stop-color="#3b73f6" stop-opacity=".7"/>
+  </linearGradient>
+</defs>
+<g stroke="url(#ink)" stroke-linecap="round">
+  <path d="M0 182 C115 195 155 58 304 93 S471 206 590 56" stroke-width="1.55" stroke-dasharray=".01 6.30" opacity="0.40"/>
+  <path d="M0 184 C115 193 155 56 304 95 S471 205 590 53" stroke-width="1.63" stroke-dasharray=".01 6.34" opacity="0.44"/>
+  <path d="M0 187 C115 191 155 53 304 97 S471 205 590 51" stroke-width="1.71" stroke-dasharray=".01 6.38" opacity="0.48"/>
+  <path d="M0 189 C115 189 155 51 304 99 S471 204 590 48" stroke-width="1.79" stroke-dasharray=".01 6.41" opacity="0.52"/>
+  <path d="M0 192 C115 187 155 48 304 101 S471 203 590 46" stroke-width="1.87" stroke-dasharray=".01 6.45" opacity="0.56"/>
+  <path d="M0 194 C115 185 155 46 304 103 S471 202 590 43" stroke-width="1.94" stroke-dasharray=".01 6.49" opacity="0.60"/>
+  <path d="M0 196 C115 183 155 43 304 105 S471 202 590 41" stroke-width="2.01" stroke-dasharray=".01 6.53" opacity="0.64"/>
+  <path d="M0 199 C115 181 155 41 304 107 S471 201 590 38" stroke-width="2.08" stroke-dasharray=".01 6.57" opacity="0.68"/>
+  <path d="M0 201 C115 179 155 39 304 108 S471 200 590 36" stroke-width="2.15" stroke-dasharray=".01 6.60" opacity="0.71"/>
+  <path d="M0 203 C115 177 155 36 304 111 S471 199 590 33" stroke-width="2.22" stroke-dasharray=".01 6.64" opacity="0.74"/>
+  <path d="M0 206 C115 175 155 34 304 113 S471 197 590 31" stroke-width="2.28" stroke-dasharray=".01 6.68" opacity="0.77"/>
+  <path d="M0 208 C115 172 155 31 304 115 S471 196 590 28" stroke-width="2.33" stroke-dasharray=".01 6.72" opacity="0.80"/>
+  <path d="M0 211 C115 170 155 29 304 117 S471 195 590 25" stroke-width="2.39" stroke-dasharray=".01 6.76" opacity="0.83"/>
+  <path d="M0 213 C115 168 155 26 304 119 S471 193 590 23" stroke-width="2.43" stroke-dasharray=".01 6.80" opacity="0.85"/>
+  <path d="M0 215 C115 166 155 24 304 121 S471 192 590 20" stroke-width="2.48" stroke-dasharray=".01 6.83" opacity="0.88"/>
+  <path d="M0 218 C115 164 155 22 304 123 S471 190 590 18" stroke-width="2.51" stroke-dasharray=".01 6.87" opacity="0.90"/>
+  <path d="M0 220 C115 162 155 19 304 126 S471 188 590 15" stroke-width="2.55" stroke-dasharray=".01 6.91" opacity="0.91"/>
+  <path d="M0 222 C115 160 155 17 304 128 S471 186 590 13" stroke-width="2.57" stroke-dasharray=".01 6.95" opacity="0.93"/>
+  <path d="M0 225 C115 158 155 14 304 130 S471 184 590 10" stroke-width="2.59" stroke-dasharray=".01 6.99" opacity="0.94"/>
+  <path d="M0 227 C115 156 155 12 304 133 S471 182 590 8" stroke-width="2.61" stroke-dasharray=".01 7.02" opacity="0.94"/>
+  <path d="M0 230 C115 154 155 9 304 135 S471 180 590 5" stroke-width="2.62" stroke-dasharray=".01 7.06" opacity="0.95"/>
+  <path d="M0 232 C115 152 155 7 304 138 S471 177 590 3" stroke-width="2.62" stroke-dasharray=".01 7.10" opacity="0.95"/>
+  <path d="M0 234 C115 150 155 5 304 140 S471 174 590 0" stroke-width="2.62" stroke-dasharray=".01 7.14" opacity="0.95"/>
+  <path d="M0 237 C115 148 155 2 304 143 S471 171 590 -3" stroke-width="2.61" stroke-dasharray=".01 7.18" opacity="0.94"/>
+  <path d="M0 239 C115 146 155 0 304 145 S471 168 590 -5" stroke-width="2.59" stroke-dasharray=".01 7.21" opacity="0.94"/>
+  <path d="M0 242 C115 144 155 -3 304 148 S471 165 590 -8" stroke-width="2.57" stroke-dasharray=".01 7.25" opacity="0.93"/>
+  <path d="M0 244 C115 142 155 -5 304 151 S471 162 590 -10" stroke-width="2.55" stroke-dasharray=".01 7.29" opacity="0.91"/>
+  <path d="M0 246 C115 140 155 -8 304 153 S471 159 590 -13" stroke-width="2.51" stroke-dasharray=".01 7.33" opacity="0.90"/>
+  <path d="M0 249 C115 138 155 -10 304 156 S471 155 590 -15" stroke-width="2.48" stroke-dasharray=".01 7.37" opacity="0.88"/>
+  <path d="M0 251 C115 136 155 -12 304 159 S471 152 590 -18" stroke-width="2.43" stroke-dasharray=".01 7.40" opacity="0.85"/>
+  <path d="M0 253 C115 134 155 -15 304 162 S471 148 590 -20" stroke-width="2.39" stroke-dasharray=".01 7.44" opacity="0.83"/>
+  <path d="M0 256 C115 132 155 -17 304 165 S471 144 590 -23" stroke-width="2.33" stroke-dasharray=".01 7.48" opacity="0.80"/>
+  <path d="M0 258 C115 129 155 -20 304 168 S471 140 590 -26" stroke-width="2.28" stroke-dasharray=".01 7.52" opacity="0.77"/>
+  <path d="M0 261 C115 127 155 -22 304 171 S471 136 590 -28" stroke-width="2.22" stroke-dasharray=".01 7.56" opacity="0.74"/>
+  <path d="M0 263 C115 125 155 -25 304 173 S471 132 590 -31" stroke-width="2.15" stroke-dasharray=".01 7.60" opacity="0.71"/>
+  <path d="M0 265 C115 123 155 -27 304 177 S471 127 590 -33" stroke-width="2.08" stroke-dasharray=".01 7.63" opacity="0.68"/>
+  <path d="M0 268 C115 121 155 -29 304 180 S471 123 590 -36" stroke-width="2.01" stroke-dasharray=".01 7.67" opacity="0.64"/>
+  <path d="M0 270 C115 119 155 -32 304 183 S471 119 590 -38" stroke-width="1.94" stroke-dasharray=".01 7.71" opacity="0.60"/>
+  <path d="M0 272 C115 117 155 -34 304 186 S471 114 590 -41" stroke-width="1.87" stroke-dasharray=".01 7.75" opacity="0.56"/>
+  <path d="M0 275 C115 115 155 -37 304 189 S471 110 590 -43" stroke-width="1.79" stroke-dasharray=".01 7.79" opacity="0.52"/>
+  <path d="M0 277 C115 113 155 -39 304 192 S471 105 590 -46" stroke-width="1.71" stroke-dasharray=".01 7.82" opacity="0.48"/>
+  <path d="M0 280 C115 111 155 -42 304 195 S471 101 590 -48" stroke-width="1.63" stroke-dasharray=".01 7.86" opacity="0.44"/>
+  <path d="M0 282 C115 109 155 -44 304 198 S471 96 590 -51" stroke-width="1.55" stroke-dasharray=".01 7.90" opacity="0.40"/>
+</g>
+</svg>
